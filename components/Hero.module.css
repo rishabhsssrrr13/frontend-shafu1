@@ -1,0 +1,52 @@
+.hero {
+    padding: 6rem 0;
+    background: linear-gradient(135deg, #F8FAFC 0%, #E0E7FF 100%);
+    text-align: center;
+    overflow: hidden;
+}
+
+.title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    animation: fadeUp 0.8s ease-out;
+}
+
+.title span {
+    background: linear-gradient(to right, var(--secondary), var(--accent));
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+    animation: fadeUp 0.8s ease-out 0.2s backwards;
+}
+
+.cta {
+    animation: fadeUp 0.8s ease-out 0.4s backwards;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 2.5rem;
+    }
+}
